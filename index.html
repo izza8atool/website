@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Izza Batool | Engineering Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Three.js import map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="Izza Batool logo">
+        </a>
+
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#blog">Blog</a>
+            <a href="#resume">Experience</a>
+            <a href="#contact">Contact Me</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HOME / INTRODUCTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-text">
+
+                <p class="subtitle">ASPIRING MECHANICAL ENGINEER</p>
+
+                <h1>
+                    Curiosity drives
+                    <span class="accent">discovery.</span>
+                </h1>
+
+                <p class="description">
+                    Exploring the intersection of physics, mechanics,
+                    and design. Interested in understanding how things
+                    work, why they move, and how they can be improved.
+                </p>
+
+                <a href="#about" class="text-link">
+                    A little more about me <span>↗</span>
+                </a>
+
+
+                <!-- QUICK LINKS -->
+                <div class="quick-links">
+
+                    <a href="#contact" class="quick-card contact-card">
+                        <span class="card-number">05 / GET IN TOUCH</span>
+                        <h3>Contact Me</h3>
+                        <p>Let's connect.</p>
+                        <span class="card-arrow">↗</span>
+                    </a>
+
+                    <a href="#resume" class="quick-card resume-card">
+                        <span class="card-number">04 / EXPERIENCE</span>
+                        <h3>See Resume</h3>
+                        <p>My education and experience.</p>
+                        <span class="card-arrow">↗</span>
+                    </a>
+
+                </div>
+
+                <p class="email-line">
+                    Email: <a href="mailto:izza.8atool@gmail.com">
+                        izza.8atool@gmail.com
+                    </a>
+                </p>
+
+
+            </div>
+
+
+            <!-- 3D SCREWDRIVER VISUAL -->
+            <div class="hero-visual">
+
+                <div class="visual-label">01 / EXPLORATION</div>
+
+                <div id="screwdriver-scene"></div>
+
+                <p class="visual-caption">
+                    Form follows function.
+                </p>
+
+                <div class="visual-number">01</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT ME -->
+        <section class="about-section" id="about">
+
+            <div class="section-label">02 / ABOUT ME</div>
+
+            <div class="about-layout">
+
+                <div class="about-image">
+                    <img src="images/about-photo.webp" alt="Portrait of me">
+                </div>
+
+                <div class="about-content">
+
+                    <h2>About <span class="accent">Me.</span></h2>
+
+                    <p>
+                        One of my greatest passions is rock climbing. Figuring out how to distribute my weight, position
+                        my feet just right, and use momentum all present exciting challenges that I get to tackle on the
+                        wall and, hopefully, emerge victorious from. Although it may not seem like it, each climbing
+                        route is a new puzzle that requires just the right amount of curiosity and effort to solve.
+                        These are two qualities that initially drew me to climbing and continue to make it so rewarding.
+
+                    </p>
+
+                    <p>
+                        Following my interest in climbing, I naturally developed a passion for physics. The forces and
+                        mechanisms that govern how objects move sounded like something right up my alley, and I was not
+                        wrong. I found myself particularly drawn to concepts such as force, energy, and motion, wanting
+                        to understand the principles behind how objects behave. More than anything, I wanted to explore
+                        how these concepts could be used to explain real-world phenomena.
+                    </p>
+
+                    <p>
+                        Climbing is a rather hands-on hobby, and before long, I realized that I had the same urge when
+                        it came to physics: I wanted to get my hands on something and just go! I found myself wanting to
+                        design and develop my own mechanisms, whether that meant improving upon a classic egg-drop
+                        experiment or bringing a new concept I had daydreamed about to life. Naturally, all of this led
+                        me to mechanical engineering. As I work toward that goal, I hope to strengthen my ability to
+                        approach unfamiliar problems, translate theoretical concepts into practical applications, and
+                        develop the technical confidence to contribute meaningfully to innovative technologies.
+                        Ultimately, I want to help create a future in which improved mechanical systems allow us to
+                        interact with the world around us in new and better ways.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- BLOG SECTION -->
+        <section class="page-section blog-section" id="blog">
+
+            <div class="section-label">03 / BLOG</div>
+
+            <h2>
+                Learning to
+                <span class="accent">Learn.</span>
+            </h2>
+
+            <div class="blog-layout">
+
+                <div class="blog-content">
+
+                    <h3>When knowing the formula isn't enough</h3>
+
+                    <p>
+                        There is something strangely frustrating about understanding a concept in class,
+                        only to find yourself completely lost when faced with a problem that approaches
+                        it differently. For a while, this was my experience with physics. I could recognize
+                        equations, follow familiar procedures, and arrive at an answer. However, when a
+                        problem required me to think beyond what I had practiced, I often struggled to
+                        figure out where to begin.
+                    </p>
+
+                    <h3>Learning beyond the equations</h3>
+
+                    <p>
+                        This became especially apparent when I began taking AP Physics C. The course
+                        introduced me to concepts involving calculus before I had formally learned them
+                        in AP Calculus. Suddenly, I was working with derivatives, integrals, and
+                        differential equations without fully understanding the math behind them.
+                    </p>
+
+                    <p>
+                        My initial approach was to memorize the steps. If I recognized a certain type
+                        of problem, I would try to remember which equation to use and what calculations
+                        followed. This worked occasionally, but it also left me dependent on recognizing
+                        familiar patterns. <strong>I knew how to follow the process, but I didn't always
+                            understand why the process worked.</strong>
+                    </p>
+
+                    <p>
+                        Eventually, I realized that I needed to change how I approached the subject.
+                        Instead of immediately searching for an equation, I began asking myself what
+                        was actually happening in the problem. What does this quantity represent?
+                        Why does this relationship exist? What is the equation describing physically?
+                    </p>
+
+                    <p>
+                        These questions made a difference. Derivatives became more than another set
+                        of rules to memorize; they described how something changes. Integrals became
+                        more than calculations; they helped explain how smaller quantities accumulate
+                        into a larger result.
+                    </p>
+
+                    <p>
+                    <strong>The math began to feel less like a
+                        collection of unrelated steps and more like a coherent process that described
+                        the physical world.</strong>
+                    </p>
+
+                    <h3>A different way of approaching problems</h3>
+
+                    <p>
+                        What I found most valuable was that this change in perspective extended
+                        beyond physics.
+                    </p>
+
+                    <p>
+                        I began to appreciate the importance of understanding a
+                        problem before attempting to solve it. Sometimes, the most useful step is
+                        not immediately calculating an answer, but identifying what information
+                        matters and how different parts of a system relate to one another.
+                    </p>
+
+                    <p>
+                        This is also what draws me toward mechanical engineering. I am interested
+                        in understanding how structures respond to forces, how motion is produced,
+                        and how mechanisms can be designed to function more effectively. These
+                        are not questions that can always be answered by simply plugging numbers
+                        into an equation.
+                    <p>
+
+                    <p>
+                    They require curiosity, experimentation, and an
+                    <strong>understanding</strong> of the principles behind the results.
+                    </p>
+
+                    <h3>The lesson I want to carry forward</h3>
+
+                    <p>
+                        I still have plenty to learn, and I certainly do not expect every problem
+                        to become easy. However, this experience has changed what I consider
+                        meaningful progress. <strong>Success is not simply reaching the correct
+                            answer. Success is also understanding how to reach the correct answer.</strong>
+                    </p>
+
+                    <p>
+                        As I continue studying physics and work toward a future in mechanical
+                        engineering, I want to carry this mindset with me.
+                    </p>
+
+                    <p>
+                    I hope to become
+                    someone who does not settle for knowing that something works, but instead
+                    wants to understand <strong>why</strong> it works, how it could work differently, and how
+                    it could be improved. After all, I think the most interesting discoveries
+                    begin with a question.
+                    </p>
+
+                </div>
+
+                <div class="blog-images">
+
+                    <img src="blog-images/pencil.jpg" alt="Blog image 1">
+
+                    <img src="blog-images/confusion.jpg" alt="Blog image 2">
+
+                    <img src="blog-images/understanding.jpg" alt="Blog image 3">
+
+                    <img src="blog-images/gear.jpg" alt="Blog image 4">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESUME -->
+        <section class="resume-section" id="resume">
+
+            <div class="section-label">04 / EXPERIENCE</div>
+
+            <h2>My <span class="accent">Resume.</span></h2>
+
+            <p class="resume-description">
+                An overview of my education, skills, and experience.
+            </p>
+
+            <div class="resume-image">
+                <img src="images/resume-preview.jpg" alt="Preview of my resume">
+            </div>
+
+        </section>
+
+
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+
+            <div class="section-label">05 / Contact Me</div>
+
+            <h2>Let's <span class="accent">Connect.</span></h2>
+
+            <p>
+                Want to get in touch?
+                I'd be happy to hear from you.
+            </p>
+
+            <p class="contact-info">
+                <span class="contact-label email-label">Email:</span>
+                izza.8atool@gmail.com
+            </p>
+
+            <p class="contact-info">
+                <span class="contact-label phone-label">Phone:</span>
+                (224) 363-1589
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Izza Batool</p>
+
+        <p>Built with curiosity.</p>
+
+    </footer>
+
+
+    <!-- SCROLL PROGRESS INDICATOR -->
+    <div class="scroll-indicator" aria-hidden="true">
+
+        <div class="scroll-track">
+
+            <div class="scroll-fill"></div>
+
+            <div class="scroll-ticks"></div>
+
+            <div class="scroll-dot"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
